@@ -1,3 +1,3 @@
 This is a list of links to notes where this project was discussed.
 
-- [2019-03-16.](https://hackmd.io/s/rkfophcD4) Saturday #civictech coworking.
+- [2019-03-16.](https://hackmd.io/s/rkfophcD4) Saturday #civictech coworking. Community infra onboarding, and trello pitch board.
